@@ -7,11 +7,12 @@
         "costIncreaseTime": 1.0,
         "moveMultiplier": 0.5,
         "steeringEnabled": true,
+        "reachableCheckIgnoreStartTile": false,
         "isTrainingLevel": false,
         "isHardTrainingLevel": false,
         "isPredefinedCardsSelectable": false,
         "displayRestTime": false,
-        "maxPlayTime": -1.0,
+        "maxPlayTime": 0.0,
         "functionDisableMask": "NONE",
         "configBlackBoard": null
     },
@@ -3850,7 +3851,7 @@
                 },
                 "description": {
                     "m_defined": true,
-                    "m_value": "전장에 있는 동안 환생의 피조물의 <@eb.key>공격력 상승</>, 동시에 공격 시 <@eb.key>쇠약 손상</> 적용"
+                    "m_value": "전장에 있는 동안 환생의 피조물의 <@eb.key>공격력 증가</>, 동시에 공격 시 <@eb.key>쇠약 손상</> 적용"
                 },
                 "prefabKey": {
                     "m_defined": true,
@@ -3941,6 +3942,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": false
@@ -3958,7 +3963,7 @@
                         "m_value": false
                     },
                     "levitateImmune": {
-                        "m_defined": true,
+                        "m_defined": false,
                         "m_value": false
                     },
                     "disarmedCombatImmune": {
@@ -3977,8 +3982,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -4151,6 +4160,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -4187,8 +4200,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -4339,6 +4356,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": false
@@ -4356,7 +4377,7 @@
                         "m_value": false
                     },
                     "levitateImmune": {
-                        "m_defined": true,
+                        "m_defined": false,
                         "m_value": false
                     },
                     "disarmedCombatImmune": {
@@ -4375,8 +4396,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -4553,6 +4578,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": false
@@ -4570,7 +4599,7 @@
                         "m_value": false
                     },
                     "levitateImmune": {
-                        "m_defined": true,
+                        "m_defined": false,
                         "m_value": false
                     },
                     "disarmedCombatImmune": {
@@ -4589,8 +4618,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,

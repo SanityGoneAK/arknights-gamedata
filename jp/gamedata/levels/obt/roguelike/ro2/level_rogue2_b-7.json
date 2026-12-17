@@ -7,11 +7,12 @@
         "costIncreaseTime": 1.0,
         "moveMultiplier": 0.5,
         "steeringEnabled": true,
+        "reachableCheckIgnoreStartTile": false,
         "isTrainingLevel": false,
         "isHardTrainingLevel": false,
         "isPredefinedCardsSelectable": false,
         "displayRestTime": false,
-        "maxPlayTime": -1.0,
+        "maxPlayTime": 0.0,
         "functionDisableMask": "NONE",
         "configBlackBoard": null
     },
@@ -19787,6 +19788,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -19823,8 +19828,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -19969,6 +19978,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -20005,8 +20018,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -20151,6 +20168,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -88866559
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -20168,8 +20189,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -20187,8 +20208,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -20346,6 +20371,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -20382,8 +20411,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -20528,6 +20561,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -177209087
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -20545,8 +20582,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -20564,8 +20601,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -20723,6 +20764,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -20759,8 +20804,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -20905,6 +20954,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -262143743
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -20922,8 +20975,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -20941,8 +20994,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -21100,6 +21157,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -21136,8 +21197,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -21282,6 +21347,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -346816255
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -21299,8 +21368,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -21318,8 +21387,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -21477,6 +21550,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -21513,8 +21590,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -21659,6 +21740,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -431750911
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -21676,8 +21761,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -21695,8 +21780,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -21854,6 +21943,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -21890,8 +21983,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -22036,6 +22133,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -516161279
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -22053,8 +22154,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -22072,8 +22173,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -22231,6 +22336,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -22267,8 +22376,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -22413,6 +22526,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -600571647
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -22430,8 +22547,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -22449,8 +22566,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -22608,6 +22729,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -22644,8 +22769,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -22790,6 +22919,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -684982015
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -22807,8 +22940,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -22826,8 +22959,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -22985,6 +23122,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -23021,8 +23162,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -23167,6 +23312,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -769916671
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -23184,8 +23333,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -23203,8 +23352,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -23362,6 +23515,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -23398,8 +23555,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -23544,6 +23705,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -854851327
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -23561,8 +23726,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -23580,8 +23745,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -23739,6 +23908,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -23775,8 +23948,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -23921,6 +24098,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -939261695
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -23938,8 +24119,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -23957,8 +24138,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -24116,6 +24301,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -24152,8 +24341,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -24298,6 +24491,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -1023672063
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -24315,8 +24512,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -24334,8 +24531,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -24493,6 +24694,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -24529,8 +24734,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -24675,6 +24884,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -1108344575
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -24692,8 +24905,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -24711,8 +24924,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
@@ -24870,6 +25087,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": false,
+                        "m_value": 0
+                    },
                     "stunImmune": {
                         "m_defined": false,
                         "m_value": false
@@ -24906,8 +25127,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": false,
@@ -25052,6 +25277,10 @@
                         "m_defined": false,
                         "m_value": 0.0
                     },
+                    "blockVolume": {
+                        "m_defined": true,
+                        "m_value": -1192492799
+                    },
                     "stunImmune": {
                         "m_defined": true,
                         "m_value": true
@@ -25069,8 +25298,8 @@
                         "m_value": true
                     },
                     "levitateImmune": {
-                        "m_defined": true,
-                        "m_value": true
+                        "m_defined": false,
+                        "m_value": false
                     },
                     "disarmedCombatImmune": {
                         "m_defined": false,
@@ -25088,8 +25317,12 @@
                         "m_defined": false,
                         "m_value": false
                     },
-                    "teleportImmune": null,
-                    "groundBoundImmune": null
+                    "teleportImmune": {
+                        "m_defined": false,
+                        "m_value": false
+                    },
+                    "groundBoundImmune": null,
+                    "isolateImmune": null
                 },
                 "applyWay": {
                     "m_defined": true,
