@@ -3,10 +3,12 @@ local list =
 {
   
   "HotFixes/TestStubHotfixer",
-  "HotFixes/PCHotfixer",
-  "HotFixes/UICharTabGroupInAutochessHotfixer",
-  "HotFixes/EPControllerHotfixer",
-  "Hotfixes/AVGControllerHotfixer"
+  "HotFixes/ArkventHotfixer",
+  "HotFixes/ArkventDepthOfFieldHolderHotfixer",
+  "HotFixes/CopyDepthTextureHotfixer",
+  "HotFixes/RL06ShopHotfixer",
+  "HotFixes/SandboxV3BattleSaveManagerHotfixer",
+  "HotFixes/ArkhubPixelShowLimitHotfixer",
 };
 
 return list;

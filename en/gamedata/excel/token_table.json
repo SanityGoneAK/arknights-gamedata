@@ -59,6 +59,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -67,7 +68,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     },
                     {
@@ -90,6 +94,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -98,7 +103,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     }
                 ],
@@ -172,6 +180,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -180,7 +189,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     },
                     {
@@ -203,6 +215,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -211,7 +224,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     }
                 ],
@@ -285,6 +301,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -293,7 +310,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     },
                     {
@@ -316,6 +336,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -324,7 +345,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     }
                 ],
@@ -409,6 +433,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -417,7 +442,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     },
                     {
@@ -440,6 +468,7 @@
                             "tauntLevel": 0,
                             "massLevel": 0,
                             "baseForceLevel": 0,
+                            "blockVolume": 0,
                             "stunImmune": false,
                             "silenceImmune": false,
                             "sleepImmune": false,
@@ -448,7 +477,10 @@
                             "disarmedCombatImmune": false,
                             "fearedImmune": false,
                             "palsyImmune": false,
-                            "attractImmune": false
+                            "attractImmune": false,
+                            "teleportImmune": false,
+                            "groundBoundImmune": false,
+                            "isolateImmune": false
                         }
                     }
                 ],
