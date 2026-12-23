@@ -1349,6 +1349,63 @@
             "bindMainlineRetroZoneId": null,
             "diamondRewardCount": 0
         },
+        "rogue_6": {
+            "zoneID": "rogue_6",
+            "zoneIndex": 6,
+            "type": "ROGUELIKE",
+            "zoneNameFirst": null,
+            "zoneNameSecond": null,
+            "zoneNameTitleCurrent": null,
+            "zoneNameTitleUnCurrent": null,
+            "zoneNameTitleEx": null,
+            "zoneNameThird": null,
+            "lockedText": null,
+            "antiSpoilerId": null,
+            "canPreview": false,
+            "hasAdditionalPanel": false,
+            "sixStarMilestoneGroupId": null,
+            "bindMainlineZoneId": null,
+            "bindMainlineRetroZoneId": null,
+            "diamondRewardCount": 0
+        },
+        "act43sre_zone1": {
+            "zoneID": "act43sre_zone1",
+            "zoneIndex": 0,
+            "type": "ACTIVITY",
+            "zoneNameFirst": null,
+            "zoneNameSecond": "Performance Begins",
+            "zoneNameTitleCurrent": null,
+            "zoneNameTitleUnCurrent": null,
+            "zoneNameTitleEx": null,
+            "zoneNameThird": null,
+            "lockedText": null,
+            "antiSpoilerId": null,
+            "canPreview": false,
+            "hasAdditionalPanel": false,
+            "sixStarMilestoneGroupId": null,
+            "bindMainlineZoneId": null,
+            "bindMainlineRetroZoneId": null,
+            "diamondRewardCount": 0
+        },
+        "act43sre_zone2": {
+            "zoneID": "act43sre_zone2",
+            "zoneIndex": 1,
+            "type": "ACTIVITY",
+            "zoneNameFirst": null,
+            "zoneNameSecond": "For Drama, For Eternity",
+            "zoneNameTitleCurrent": null,
+            "zoneNameTitleUnCurrent": null,
+            "zoneNameTitleEx": null,
+            "zoneNameThird": null,
+            "lockedText": null,
+            "antiSpoilerId": null,
+            "canPreview": false,
+            "hasAdditionalPanel": false,
+            "sixStarMilestoneGroupId": null,
+            "bindMainlineZoneId": null,
+            "bindMainlineRetroZoneId": null,
+            "diamondRewardCount": 0
+        },
         "act21mini_zone1": {
             "zoneID": "act21mini_zone1",
             "zoneIndex": 0,
@@ -8682,6 +8739,44 @@
             "bindMainlineZoneId": null,
             "bindMainlineRetroZoneId": null,
             "diamondRewardCount": 0
+        },
+        "permanent_sidestory_33_zone1": {
+            "zoneID": "permanent_sidestory_33_zone1",
+            "zoneIndex": 0,
+            "type": "SIDESTORY",
+            "zoneNameFirst": null,
+            "zoneNameSecond": "Performance Begins",
+            "zoneNameTitleCurrent": null,
+            "zoneNameTitleUnCurrent": null,
+            "zoneNameTitleEx": null,
+            "zoneNameThird": null,
+            "lockedText": null,
+            "antiSpoilerId": null,
+            "canPreview": false,
+            "hasAdditionalPanel": false,
+            "sixStarMilestoneGroupId": null,
+            "bindMainlineZoneId": null,
+            "bindMainlineRetroZoneId": null,
+            "diamondRewardCount": 0
+        },
+        "permanent_sidestory_33_zone2": {
+            "zoneID": "permanent_sidestory_33_zone2",
+            "zoneIndex": 1,
+            "type": "SIDESTORY",
+            "zoneNameFirst": null,
+            "zoneNameSecond": "For Drama, For Eternity",
+            "zoneNameTitleCurrent": null,
+            "zoneNameTitleUnCurrent": null,
+            "zoneNameTitleEx": null,
+            "zoneNameThird": null,
+            "lockedText": null,
+            "antiSpoilerId": null,
+            "canPreview": false,
+            "hasAdditionalPanel": false,
+            "sixStarMilestoneGroupId": null,
+            "bindMainlineZoneId": null,
+            "bindMainlineRetroZoneId": null,
+            "diamondRewardCount": 0
         }
     },
     "weeklyAdditionInfo": {
@@ -8771,6 +8866,14 @@
         }
     },
     "zoneValidInfo": {
+        "act43sre_zone1": {
+            "startTs": 1798282800,
+            "endTs": 1799146799
+        },
+        "act43sre_zone2": {
+            "startTs": 1798282800,
+            "endTs": 1799146799
+        },
         "act21mini_zone1": {
             "startTs": 1797508800,
             "endTs": 1798109999

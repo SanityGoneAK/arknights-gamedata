@@ -1164,6 +1164,9 @@
         "char_4194_rmixer": [
             "char_4194_rmixer"
         ],
+        "char_4230_mcnist": [
+            "char_4230_mcnist"
+        ],
         "char_2026_yu": [
             "char_2026_yu"
         ],
@@ -2726,6 +2729,14 @@
             "master_radian_4",
             "master_radian_5",
             "master_radian_6"
+        ],
+        "char_4230_mcnist": [
+            "master_mcnist_6",
+            "master_mcnist_5",
+            "master_mcnist_1",
+            "master_mcnist_4",
+            "master_mcnist_2",
+            "master_mcnist_3"
         ]
     },
     "charMasterDataMap": {
@@ -2864,6 +2875,138 @@
                     "name": "Expert Fighter II",
                     "description": "In [Sui's Garden of Grotesqueries], Raidian and her summons have HP and DEF +30%, and RES +15",
                     "conditionDesc": "Integrated Strategies: goes into effect after recruiting in Sui's Garden of Grotesqueries"
+                }
+            ]
+        },
+        "master_mcnist_6": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_6",
+            "sortId": 7,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Backup I",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist will join your team as a temporary assistant after entering Floor 1",
+                    "conditionDesc": "Does not require recruitment; goes into effect after entering Floor 1"
+                }
+            ]
+        },
+        "master_mcnist_5": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_5",
+            "sortId": 8,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Backup II",
+                    "description": "Special Squad effect increased",
+                    "conditionDesc": "Does not require recruitment, goes into effect after training to Elite 2"
+                }
+            ]
+        },
+        "master_mcnist_1": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_1",
+            "sortId": 9,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Recruit I",
+                    "description": "In [The Black Flow of the Drowning Seekers], costs -2 Hope to recruit",
+                    "conditionDesc": "Integrated Strategies: Goes into effect when recruiting in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 2,
+                    "name": "Expert Recruit I",
+                    "description": "In [The Black Flow of the Drowning Seekers], costs -2 Hope to recruit, costs -2 Hope to promote",
+                    "conditionDesc": "Integrated Strategies: Goes into effect when recruiting in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 3,
+                    "name": "Expert Recruit I",
+                    "description": "In [The Black Flow of the Drowning Seekers], costs -4 Hope to recruit, costs -2 Hope to promote",
+                    "conditionDesc": "Integrated Strategies: Goes into effect when recruiting in The Black Flow of the Drowning Seekers"
+                }
+            ]
+        },
+        "master_mcnist_4": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_4",
+            "sortId": 10,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Recruit II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Receptacle Capacity +1 when recruited",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 2,
+                    "name": "Expert Recruit II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Receptacle Capacity +1 when recruited, and obtain [Standard Engine] when promoted",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 3,
+                    "name": "Expert Recruit II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Receptacle Capacity +2 when recruited, and obtain [Structural Principle] when promoted",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                }
+            ]
+        },
+        "master_mcnist_2": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_2",
+            "sortId": 11,
+            "masterType": "BATTLE",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Fighter I",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon have HP +20%",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 2,
+                    "name": "Expert Fighter I",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon have HP and DEF +25%",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 3,
+                    "name": "Expert Fighter I",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon have HP and DEF +30%, RES +15",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                }
+            ]
+        },
+        "master_mcnist_3": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_3",
+            "sortId": 12,
+            "masterType": "BATTLE",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "Expert Fighter II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon deal 25% ATK as Arts damage per second to blocked enemies",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 2,
+                    "name": "Expert Fighter II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon deal 35% ATK as Arts damage per second to blocked enemies",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
+                },
+                {
+                    "level": 3,
+                    "name": "Expert Fighter II",
+                    "description": "In [The Black Flow of the Drowning Seekers], Mechanist and his Summon deal 50% ATK as Arts damage per second to blocked enemies",
+                    "conditionDesc": "Integrated Strategies: Goes into effect after being recruited in The Black Flow of the Drowning Seekers"
                 }
             ]
         }

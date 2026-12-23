@@ -1164,6 +1164,9 @@
         "char_4194_rmixer": [
             "char_4194_rmixer"
         ],
+        "char_4230_mcnist": [
+            "char_4230_mcnist"
+        ],
         "char_2026_yu": [
             "char_2026_yu"
         ],
@@ -2726,6 +2729,14 @@
             "master_radian_4",
             "master_radian_5",
             "master_radian_6"
+        ],
+        "char_4230_mcnist": [
+            "master_mcnist_6",
+            "master_mcnist_5",
+            "master_mcnist_1",
+            "master_mcnist_4",
+            "master_mcnist_2",
+            "master_mcnist_3"
         ]
     },
     "charMasterDataMap": {
@@ -2864,6 +2875,138 @@
                     "name": "戦闘技巧 II",
                     "description": "【歳の界園志異】において、レイディアンとその召喚物の最大HP・防御力+30%、術耐性+15",
                     "conditionDesc": "統合戦略：歳の界園志異での招集後に効果発動"
+                }
+            ]
+        },
+        "master_mcnist_6": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_6",
+            "sortId": 7,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "支援技巧 I",
+                    "description": "【堕落者の黒流樹海】で第1エリアに入ると、メカニストが臨時支援としてチームに加入する",
+                    "conditionDesc": "招集不要で、第1エリア突入時に効果発動"
+                }
+            ]
+        },
+        "master_mcnist_5": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_5",
+            "sortId": 8,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "支援技巧 II",
+                    "description": "特別行動分隊の効果上昇",
+                    "conditionDesc": "招集不要で、昇進段階2まで育成すると効果発動"
+                }
+            ]
+        },
+        "master_mcnist_1": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_1",
+            "sortId": 9,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "招集技巧 I",
+                    "description": "【堕落者の黒流樹海】で招集される際の希望消費-2",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集時に効果発動"
+                },
+                {
+                    "level": 2,
+                    "name": "招集技巧 I",
+                    "description": "【堕落者の黒流樹海】で招集される際の希望消費-2、昇進させられる際の希望消費-2",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集時に効果発動"
+                },
+                {
+                    "level": 3,
+                    "name": "招集技巧 I",
+                    "description": "【堕落者の黒流樹海】で招集される際の希望消費-4、昇進させられる際の希望消費-2",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集時に効果発動"
+                }
+            ]
+        },
+        "master_mcnist_4": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_4",
+            "sortId": 10,
+            "masterType": "SYSTEM",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "招集技巧 II",
+                    "description": "【堕落者の黒流樹海】で招集されると、部品箱の容量+1",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 2,
+                    "name": "招集技巧 II",
+                    "description": "【堕落者の黒流樹海】で招集されると、部品箱の容量+1、昇進させられると【標準エンジン】を獲得",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 3,
+                    "name": "招集技巧 II",
+                    "description": "【堕落者の黒流樹海】で招集されると、部品箱の容量+2、昇進させられると【構造性原理】を獲得",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                }
+            ]
+        },
+        "master_mcnist_2": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_2",
+            "sortId": 11,
+            "masterType": "BATTLE",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "戦闘技巧 I",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物の最大HP+20%",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 2,
+                    "name": "戦闘技巧 I",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物の最大HP・防御力+25%",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 3,
+                    "name": "戦闘技巧 I",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物の最大HP・防御力+30%、術耐性+15",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                }
+            ]
+        },
+        "master_mcnist_3": {
+            "charId": "char_4230_mcnist",
+            "masterId": "master_mcnist_3",
+            "sortId": 12,
+            "masterType": "BATTLE",
+            "levelList": [
+                {
+                    "level": 1,
+                    "name": "戦闘技巧 II",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物はブロック中の敵に毎秒攻撃力の25%の術ダメージを与える",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 2,
+                    "name": "戦闘技巧 II",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物はブロック中の敵に毎秒攻撃力の35%の術ダメージを与える",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
+                },
+                {
+                    "level": 3,
+                    "name": "戦闘技巧 II",
+                    "description": "【堕落者の黒流樹海】において、メカニストとその召喚物はブロック中の敵に毎秒攻撃力の50%の術ダメージを与える",
+                    "conditionDesc": "統合戦略：堕落者の黒流樹海での招集後に効果発動"
                 }
             ]
         }

@@ -55918,6 +55918,31 @@
                 ]
             },
             "isOverWrite": true
+        },
+        "furni_act80d4_rabbitsLight_01": {
+            "showedObjNames": {
+                "HIGHEST": [
+                    "furni_rabbitsLight_01",
+                    "Bone_all",
+                    "S_furni_act80d4_rabbitsLight_01"
+                ],
+                "HIGH": [
+                    "furni_rabbitsLight_01",
+                    "Bone_all",
+                    "S_furni_act80d4_rabbitsLight_01"
+                ],
+                "LOW": [
+                    "furni_rabbitsLight_01",
+                    "Bone_all",
+                    "S_furni_act80d4_rabbitsLight_01"
+                ],
+                "LOWEST": [
+                    "furni_rabbitsLight_01",
+                    "Bone_all",
+                    "S_furni_act80d4_rabbitsLight_01"
+                ]
+            },
+            "isOverWrite": false
         }
     }
 }
